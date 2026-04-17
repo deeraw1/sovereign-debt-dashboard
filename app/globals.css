@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg:       #060810;
+  --surface:  #0b0e18;
+  --surface2: #0f1220;
+  --border:   #151c2e;
+  --border2:  #1a2440;
+  --text:     #e8eaf0;
+  --muted:    #8a9ab8;
+  --faint:    #3a4a60;
+  --accent:   #c8a83a;
+  --accent2:  #f0cc5a;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: var(--bg); color: var(--text);
+  font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+hr { border: none; border-top: 1px solid var(--border); margin: 32px 0; }
+
+.section-label {
+  font-size: 0.68rem; font-weight: 700; letter-spacing: 1.8px;
+  text-transform: uppercase; color: var(--accent2); margin-bottom: 4px;
+}
+.section-title {
+  font-size: 1.15rem; font-weight: 700; color: var(--text);
+  padding-bottom: 12px; border-bottom: 1px solid var(--border);
+  margin-bottom: 22px;
+}
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 22px; }
+
+input[type="number"], input[type="text"], select {
+  background: var(--surface2); border: 1px solid var(--border2);
+  border-radius: 8px; color: var(--text); padding: 9px 12px;
+  font-size: 0.9rem; width: 100%; outline: none; transition: border-color 0.15s;
+}
+input:focus, select:focus { border-color: var(--accent2); }
+
+.field-label {
+  display: block; font-size: 0.74rem; font-weight: 600;
+  color: var(--muted); text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 5px;
+}
+.tag {
+  background: rgba(200,168,58,0.1); border: 1px solid rgba(200,168,58,0.22);
+  border-radius: 20px; padding: 4px 13px; font-size: 0.74rem; font-weight: 600; color: var(--accent2);
+}
+.btn-primary {
+  background: var(--accent); color: #000; font-weight: 700; font-size: 0.92rem;
+  padding: 11px 32px; border: none; border-radius: 9px; cursor: pointer; transition: opacity 0.15s;
+}
+.btn-primary:hover { opacity: 0.88; }
+.btn-primary:disabled { opacity: 0.4; cursor: not-allowed; }
+
+.htable { border-collapse: collapse; font-size: 0.84rem; }
+.htable th {
+  background: var(--surface2); color: var(--muted); font-size: 0.72rem; font-weight: 700;
+  letter-spacing: 0.8px; text-transform: uppercase; padding: 9px 14px; text-align: left;
+  border-bottom: 1px solid var(--border2);
+}
+.htable td { padding: 9px 14px; border-bottom: 1px solid var(--border); color: var(--text); }
+.htable tr:last-child td { border-bottom: none; }
+.htable tr:hover td { background: rgba(255,255,255,0.02); }
